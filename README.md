@@ -1,6 +1,6 @@
 # docear-mm-to-org
 
-Script to convert [Docear](https://www.docear.org) mindmap files to org-mode. Created with GitHub copilot. It should work with [Freeplane](https://docs.freeplane.org/) files too. Created almost exclusively with GitHub copilot.
+Script to convert [Docear](https://www.docear.org) mindmap files to org-mode. It should work with [Freeplane](https://docs.freeplane.org/) files too. Created almost exclusively with GitHub copilot.
 
 The conversion keeps the root node as the Org file title, then renders each
 subsequent branch as nested org headings. Selected node metadata is preserved:
